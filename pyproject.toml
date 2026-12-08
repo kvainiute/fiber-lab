@@ -1,0 +1,27 @@
+# pyproject.toml is the single config file for a modern Python project.
+# uv reads it to know which Python version and which libraries to install.
+
+[project]
+name = "fiber-lab"                       # project name, used if you ever build a package
+version = "0.1.0"                        # your own version number, bump it when you like
+description = "AI features for a fiber-arts community app, built with Claude"
+requires-python = ">=3.12"               # 3.12+ gives nicer error messages and modern typing syntax
+dependencies = [
+    "anthropic>=0.40",     # official Claude API client
+    "httpx>=0.27",         # modern HTTP client for downloading web pages (has timeouts, redirects)
+    "beautifulsoup4>=4.12",# parses messy HTML so we can strip menus, scripts and ads
+    "pydantic>=2.7",       # defines the shape of our data and validates what the LLM returns
+    "python-dotenv>=1.0",  # loads secrets from a .env file so keys never live in the code
+    "sentence-transformers>=6.3.0",
+    "chromadb>=1.5.9",
+    "gradio>=6.33.0",
+]
+
+# Tells uv to install the shared "fiberlab" folder as a package,
+# so every stage script can simply write "from fiberlab import ...".
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["fiberlab"]

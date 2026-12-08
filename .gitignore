@@ -1,0 +1,21 @@
+# Secrets: never commit API keys
+.env
+
+# Python and uv generated files
+__pycache__/
+*.pyc
+.venv/
+
+# Outputs you generate locally (scraped data, models, audio)
+data/*
+!data/.gitkeep
+
+# Your own list of pattern links (seed.py and find_urls.py read and write it)
+stages/stage1_seeder/seed_urls.txt
+
+# Eval cases name specific patterns and links: kept local
+stages/stage2_assistant/photo_chat_cases.jsonl
+stages/stage5_search/eval_queries.jsonl
+
+# Per-stage working notes: kept local
+stages/*/README.md

@@ -67,3 +67,7 @@ uv run python stages/stage5_search/ask.py "chunky beginner cardigan, no seaming"
 # Maker assistant chat
 uv run python stages/stage2_assistant/app.py
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE). Pattern data is not part of this repository; patterns belong to their designers.

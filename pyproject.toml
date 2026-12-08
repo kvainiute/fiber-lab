@@ -5,6 +5,7 @@
 name = "fiber-lab"                       # project name, used if you ever build a package
 version = "0.1.0"                        # your own version number, bump it when you like
 description = "AI features for a fiber-arts community app, built with Claude"
+license = "MIT"
 requires-python = ">=3.12"               # 3.12+ gives nicer error messages and modern typing syntax
 dependencies = [
     "anthropic>=0.40",     # official Claude API client
